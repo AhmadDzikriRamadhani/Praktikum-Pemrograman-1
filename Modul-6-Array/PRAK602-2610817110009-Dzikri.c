@@ -7,7 +7,6 @@ int main() {
     for (int i = 0; i < n; i++) {
         scanf("%d", &zetsu[i]);
     }
-    // Label ruangan = indeks + 1
     for (int i = 0; i < n; i++) {
         if (i > 0) {
             printf(" ");

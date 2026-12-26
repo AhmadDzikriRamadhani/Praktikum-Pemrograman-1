@@ -14,7 +14,6 @@ int main() {
     for (int i = 0; i < n2; i++) {
         scanf("%d", &baris2[i]);
     }
-    // Kalikan elemen pada indeks yang sama
     for (int i = 0; i < n1; i++) {
         if (i > 0) {
             printf(" ");
